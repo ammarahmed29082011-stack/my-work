@@ -1,0 +1,211 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(90deg, #1c1c1c, #333);
+    padding: 15px 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h1 {
+    color: #fff;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f39c12;
+}
+
+.hero {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero h2 {
+    font-size: 48px;
+    z-index: 1;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+@keyframes fadeInDown {
+    0% {opacity:0; transform: translateY(-50px);}
+    100% {opacity:1; transform: translateY(0);}
+}
+
+section {
+    padding: 40px 30px;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #1c1c1c;
+}
+
+section p {
+    margin-bottom: 15px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+    0% {opacity:0;}
+    100% {opacity:1;}
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: transform 0.5s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #1c1c1c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.social-icons {
+    margin-top: 10px;
+}
+
+.social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #f39c12;
+}
+
+.vvv{
+    width: 300px;
+}
+
+/* ===== Mobile Optimized Layout ===== */
+@media (max-width: 600px) {
+
+    /* Navbar أكبر وأسهل للضغط */
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 10px;
+    }
+
+    nav h1 {
+        font-size: 28px; /* أكبر */
+        margin-bottom: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul li {
+        margin: 10px 0; /* يسهل الضغط */
+    }
+
+    nav ul li a {
+        font-size: 20px; /* أكبر لسهولة القراءة */
+    }
+
+    /* Hero Section */
+    .hero {
+        height: 60vh; /* أكثر وضوحًا */
+        padding: 15px;
+    }
+
+    .hero h2 {
+        font-size: 36px; /* كبير جدًا */
+        margin-bottom: 10px;
+    }
+
+    /* Section Titles & Text */
+    section h2 {
+        font-size: 26px; /* أكبر */
+        margin-bottom: 12px;
+    }
+
+    section p, ul li {
+        font-size: 18px; /* أكبر لسهولة القراءة */
+        margin-bottom: 10px;
+    }
+
+    /* الصور أكبر وأقرب للنص */
+    img {
+        max-width: 100%;
+        margin-bottom: 15px;
+    }
+
+    /* Social Icons */
+    .social-icons a {
+        font-size: 26px; /* أكبر */
+        margin: 0 10px;
+    }
+
+    /* Footer */
+    footer p {
+        font-size: 18px;
+    }
+}
